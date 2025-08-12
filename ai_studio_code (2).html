@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurferSEO: Stop Guessing. Start Ranking. | Data-Driven Content Strategy</title>
+    <meta name="description" content="Stop wasting resources on content that doesn't rank. SurferSEO gives you a data-driven blueprint to dominate the search results and prove your content ROI.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #6542F0; /* Surfer's Purple */
+            --secondary-color: #FD5B3F; /* Surfer's Orange for CTAs */
+            --dark-color: #1a202c;
+            --gray-color: #4a5568;
+            --light-gray-color: #f7fafc;
+            --white-color: #ffffff;
+            --border-radius: 8px;
+        }
+        
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            color: var(--gray-color);
+            background-color: var(--white-color);
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: var(--light-gray-color);
+            text-align: center;
+            padding: 80px 0;
+        }
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 700;
+            color: var(--dark-color);
+            margin: 0 0 16px 0;
+            line-height: 1.2;
+        }
+        .hero p {
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 32px auto;
+        }
+        .cta-button {
+            display: inline-block;
+            background-color: var(--secondary-color);
+            color: var(--white-color);
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none;
+            padding: 16px 32px;
+            border-radius: var(--border-radius);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 14px 0 rgba(253, 91, 63, 0.39);
+        }
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px 0 rgba(253, 91, 63, 0.5);
+        }
+        .hero .cta-subtext {
+            display: block;
+            font-size: 14px;
+            margin-top: 12px;
+            opacity: 0.8;
+        }
+
+        /* Problem & Solution Sections */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .grid-item {
+            background: var(--white-color);
+            padding: 24px;
+            border: 1px solid #e2e8f0;
+            border-radius: var(--border-radius);
+        }
+        .grid-item h3 {
+            font-size: 20px;
+            color: var(--dark-color);
+            margin-top: 0;
+        }
+        h2.section-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--dark-color);
+            text-align: center;
+            margin-bottom: 16px;
+        }
+        .section-subtitle {
+            text-align: center;
+            font-size: 18px;
+            max-width: 600px;
+            margin: 0 auto 40px auto;
+        }
+
+        /* Proof & Comparison Section */
+        #proof {
+            background-color: var(--light-gray-color);
+        }
+        .testimonial {
+            background: var(--white-color);
+            padding: 32px;
+            border-left: 5px solid var(--primary-color);
+            border-radius: var(--border-radius);
+            margin: 40px auto;
+            max-width: 700px;
+        }
+        .testimonial p {
+            font-size: 18px;
+            font-style: italic;
+            margin: 0 0 16px 0;
+        }
+        .testimonial .author {
+            font-weight: 600;
+            font-style: normal;
+            color: var(--dark-color);
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 40px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.05);
+            border-radius: var(--border-radius);
+            overflow: hidden;
+        }
+        .comparison-table th, .comparison-table td {
+            padding: 16px;
+            text-align: center;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .comparison-table th {
+            background-color: var(--dark-color);
+            color: var(--white-color);
+            font-weight: 600;
+        }
+        .comparison-table td:first-child {
+            text-align: left;
+            font-weight: 600;
+            color: var(--dark-color);
+        }
+        .comparison-table .check {
+            color: #38A169; /* Green */
+            font-weight: 700;
+            font-size: 24px;
+        }
+        .comparison-table .cross {
+            color: #E53E3E; /* Red */
+            font-weight: 700;
+            font-size: 24px;
+        }
+        .comparison-table .highlight {
+            background-color: #f0ebff;
+        }
+
+        /* FAQ Section */
+        .faq-item {
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .faq-item summary {
+            font-size: 18px;
+            font-weight: 600;
+            padding: 20px 0;
+            cursor: pointer;
+            outline: none;
+            color: var(--dark-color);
+            position: relative;
+            padding-right: 30px;
+        }
+        .faq-item summary::after {
+            content: '+';
+            position: absolute;
+            right: 0;
+            font-size: 24px;
+            font-weight: 400;
+            transition: transform 0.2s ease-in-out;
+        }
+        .faq-item[open] summary::after {
+            transform: rotate(45deg);
+        }
+        .faq-item div {
+            padding-bottom: 20px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark-color);
+            color: var(--white-color);
+            text-align: center;
+            padding: 40px 20px;
+        }
+        footer p {
+            margin: 0 0 16px 0;
+        }
+        footer a {
+            color: var(--white-color);
+            text-decoration: underline;
+            margin: 0 10px;
+        }
+        footer .disclaimer {
+            font-size: 12px;
+            opacity: 0.6;
+            margin-top: 24px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 36px; }
+            h2.section-title { font-size: 28px; }
+            .comparison-table { font-size: 14px; }
+            .comparison-table th, .comparison-table td { padding: 12px 8px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+        <div class="container">
+            <h1>Stop Guessing. Start Dominating.</h1>
+            <p>This is not another tool. It's an entire data-driven system to give you a clear, algorithmic roadmap to outrank your competitors for any keyword. Turn your SEO from a cost center into a profit-generating asset.</p>
+            <a href="https://surferseo.com/?fpr=YOUR_AFFILIATE_ID" class="cta-button" target="_blank" rel="noopener sponsored">Start Outranking Competitors Now</a>
+            <span class="cta-subtext">See the ROI for yourself.</span>
+        </div>
+    </header>
+
+    <main>
+        <!-- PROBLEM SECTION -->
+        <section id="problem">
+            <div class="container">
+                <h2 class="section-title">If Your Content Strategy Feels Like This, You Are Wasting Resources:</h2>
+                <div class="grid">
+                    <div class="grid-item">
+                        <h3>Inconsistent Content Briefs</h3>
+                        <p>Every writer produces a different quality, leading to unpredictable results and endless revisions.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>"Best Guesses" Over Data</h3>
+                        <p>Choosing keywords and topics based on intuition instead of real-time competitive analysis.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Difficult ROI Justification</h3>
+                        <p>Struggling to prove the value of your content and SEO budget to senior management.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>High-Quality Content That Never Ranks</h3>
+                        <p>Investing thousands in great articles that remain buried on the second page of Google.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOLUTION SECTION -->
+        <section id="solution" style="background-color: var(--light-gray-color);">
+            <div class="container">
+                <h2 class="section-title">SurferSEO is Your Competitive Intelligence Engine</h2>
+                <p class="section-subtitle">We turn content creation from a subjective art into a precise science. Our system analyzes over 500 real-time ranking factors to give you the exact blueprint of what it takes to win.</p>
+                <div class="grid">
+                    <div class="grid-item">
+                        <h3>Content Editor</h3>
+                        <p>The guaranteed brief. Achieve 90+ Content Scores every time. It tells you which keywords to use, article structure, word count, and everything else required to rank.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Audit</h3>
+                        <p>Reverse-engineer success. Paste any existing URL and get an instant, actionable to-do list to optimize it and crush the current top performers.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3>Grow Flow</h3>
+                        <p>Your AI-powered SEO strategist. Get weekly, AI-driven tasks for easy wins, like adding high-impact internal links or identifying new keyword clusters.</p>
+                    </div>
+                     <div class="grid-item">
+                        <h3>Keyword Research</h3>
+                        <p>Find commercial intent, not just volume. Uncover keyword clusters that signal strong purchase intent and avoid wasting time on non-monetizable terms.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SOCIAL PROOF & COMPARISON SECTION -->
+        <section id="proof">
+            <div class="container">
+                <h2 class="section-title">The Data Doesn't Lie: Why Professionals Win with Surfer</h2>
+                <div class="testimonial">
+                    <p>"We cut our content briefing time by 70% and increased the average rank of new articles by 8 positions. Surfer pays for itself in the first month, period."</p>
+                    <span class="author">- Head of Content, B2B SaaS Marketing Agency</span>
+                </div>
+
+                <h3 style="text-align:center; font-size: 24px; color: var(--dark-color); margin-top: 60px;">Direct Comparison: SurferSEO vs. The Alternatives</h3>
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>Critical Feature</th>
+                            <th>SurferSEO</th>
+                            <th>Frase.io</th>
+                            <th>MarketMuse</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="highlight">
+                            <td>500+ Ranking Factor SERP Analysis</td>
+                            <td class="check">✔</td>
+                            <td class="cross">✖</td>
+                            <td class="cross">✖</td>
+                        </tr>
+                        <tr>
+                            <td>One-Click Existing Content Audit</td>
+                            <td class="check">✔</td>
+                            <td class="check">✔</td>
+                            <td class="cross">✖</td>
+                        </tr>
+                        <tr class="highlight">
+                            <td>AI-Driven Weekly Growth Tasks (Grow Flow)</td>
+                            <td class="check">✔</td>
+                            <td class="cross">✖</td>
+                            <td class="cross">✖</td>
+                        </tr>
+                        <tr>
+                            <td>Direct Google Docs & Jasper Integration</td>
+                            <td class="check">✔</td>
+                            <td class="cross">✖</td>
+                            <td class="cross">✖</td>
+                        </tr>
+                         <tr class="highlight">
+                            <td>Transparent, Scalable Pricing Model</td>
+                            <td class="check">✔</td>
+                            <td class="check">✔</td>
+                            <td class="cross">✖</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <!-- FAQ Section -->
+        <section id="faq">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <details class="faq-item">
+                    <summary>Is this suitable for beginners?</summary>
+                    <div>
+                        <p>Surfer is designed for professionals (agencies, freelancers, in-house marketers) who understand SEO fundamentals and want a data-driven competitive edge. It's about precision, not basics.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Is it truly worth the cost?</summary>
+                    <div>
+                        <p>Perform the calculation: what is a single page-one ranking worth to your business? Surfer is engineered to achieve that goal repeatedly, making the ROI massive. Not using it represents a significant opportunity cost.</p>
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>I already have a keyword tool, why do I need this?</summary>
+                    <div>
+                        <p>Keyword tools tell you **what** to write about. Surfer tells you **how to write it to win the rank**. It closes the critical gap between research and execution, making your existing tools more valuable.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- FINAL CTA SECTION -->
+        <section id="final-cta" class="hero">
+             <div class="container">
+                <h2 class="section-title">Ready to Turn Content into a Predictable Growth Machine?</h2>
+                <p>Stop wasting budget on content that delivers zero results. Invest in a system that guarantees ROI. Every day without Surfer is a day your competitors own the search results that should be yours.</p>
+                <a href="https://surferseo.com/?fpr=YOUR_AFFILIATE_ID" class="cta-button" target="_blank" rel="noopener sponsored">Activate Your SurferSEO System Now</a>
+                <span class="cta-subtext">Your most profitable investment this year.</span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>
+                <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a> |
+                <a href="#privacy" target="_blank">Privacy Policy</a>
+            </p>
+            <p>&copy; 2025 - All Rights Reserved.</p>
+            <p class="disclaimer">Disclaimer: This page contains affiliate links. We only recommend tools we use and trust to deliver results. Your purchase helps support our work in providing valuable analysis.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
